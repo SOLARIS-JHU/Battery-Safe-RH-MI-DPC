@@ -3,7 +3,7 @@
 **Eshagh Safarzadeh Ravajiri · Ján Drgoňa · Benjamin F. Hobbs**  
 Johns Hopkins University · Accepted to IEEE CDC 2026
 
-[arXiv paper](https://arxiv.org/abs/2609.28698) | [CDC program](https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#that5_07) | [Jupyter notebook](S-RH-MI-DPC.ipynb) | [Website — deployment pending](https://solaris-jhu.github.io/Battery-Safe-RH-MI-DPC/)
+[arXiv paper](https://arxiv.org/abs/2609.28698) | [CDC program](https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#that5_07) | [Jupyter notebook](S-RH-MI-DPC.ipynb) | [Project website](https://solaris-jhu.github.io/Battery-Safe-RH-MI-DPC/)
 
 S-RH-MI-DPC learns battery dispatch with state-of-charge feedback, mode selection, and rainflow-based degradation cost. At each control step, a mode-preserving safety filter adjusts the proposed power when needed before the first action is applied.
 
@@ -33,4 +33,4 @@ The website reports the manuscript's results. The later notebook uses a differen
 }
 ```
 
-Website deployment is pending as of 1 December 2026.
+The website was published and its served assets verified on 1 December 2026. Future website changes are validated and published by the repository's [deployment workflow](.github/workflows/pages.yml).

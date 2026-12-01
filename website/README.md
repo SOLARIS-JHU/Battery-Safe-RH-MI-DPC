@@ -6,7 +6,7 @@ A dedicated SOLARIS project page for **Safe Receding Horizon Mixed-Integer Diffe
 - Publication status: accepted to CDC 2026, verified in the [official program](https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#that5_07).
 - Research code and website repository: [SOLARIS-JHU/Battery-Safe-RH-MI-DPC](https://github.com/SOLARIS-JHU/Battery-Safe-RH-MI-DPC).
 - Website source: [website/](https://github.com/SOLARIS-JHU/Battery-Safe-RH-MI-DPC/tree/main/website).
-- Intended public website: https://solaris-jhu.github.io/Battery-Safe-RH-MI-DPC/
+- Public website: https://solaris-jhu.github.io/Battery-Safe-RH-MI-DPC/
 
 ## Design and organization
 
@@ -38,7 +38,7 @@ The existing public repository is `SOLARIS-JHU/Battery-Safe-RH-MI-DPC`. The rese
 
 The build script removes only the website's generated `_site/` directory after verifying its resolved location, then recreates it. Never publish a stale generated directory or edit the generated `gh-pages` branch manually. A successful source commit alone does not establish deployment; check the Actions run, Pages build, and actual live URL.
 
-As of 1 December 2026, integration into the existing code repository is prepared and deployment is pending. The intended live URL is https://solaris-jhu.github.io/Battery-Safe-RH-MI-DPC/. See [validation notes](research/validation.md).
+Published on 1 December 2026 at https://solaris-jhu.github.io/Battery-Safe-RH-MI-DPC/. The validation and publication workflow succeeded, and all 46 public files matched the generated artifact over HTTPS. See [validation notes](research/validation.md) for completed checks and the remaining browser-inspection limitation.
 
 ## Scientific maintenance
 
