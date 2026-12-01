@@ -1,0 +1,14 @@
+Safe Receding Horizon MI-DPC Battery project website
+
+The website code and visual foundation are adapted from Battery-MI-DPC
+(SOLARIS-JHU/Battery-MI-DPC, website/) and the TQPNet contributors
+(SOLARIS-JHU/TQPNet, website/), under the Apache License, Version 2.0.
+A copy of this license is included in LICENSE.
+
+This adaptation changes the scientific content, page structure, playback
+controls, and results presentation for arXiv:2609.28698v1.
+
+Paper figures, the SOLARIS graphical abstract, and institutional logos retain
+their original rights. The Apache license covers website code, not third-party
+research content or institutional marks. Fonts retain their OFL licenses;
+KaTeX retains its MIT license. See research/ASSETS.md for asset provenance.
