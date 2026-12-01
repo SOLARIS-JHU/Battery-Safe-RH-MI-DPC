@@ -55,13 +55,17 @@ if (settings.source?.branch !== 'gh-pages' || settings.source?.path !== '/') {
 }
 await api('/pages/builds', 'POST');
 let built = false;
+let lastBuildStatus;
 for (let attempt = 0; attempt < 30; attempt++) {
   const status = await api('/pages/builds/latest');
+  lastBuildStatus = status;
   if (status.commit === revision && status.status === 'built') { built = true; break; }
-  if (status.commit === revision && status.status === 'errored') throw new Error('Pages build failed: ' + JSON.stringify(status.error));
+  // A branch push and explicit build request can supersede one another.
+  // GitHub may briefly report the cancelled build as errored for this same
+  // revision while its replacement is queued or running. Keep polling.
   await new Promise(resolve => setTimeout(resolve, 10000));
 }
-if (!built) throw new Error('Timed out waiting for the requested Pages revision.');
+if (!built) throw new Error('Pages did not publish the requested revision: ' + JSON.stringify(lastBuildStatus));
 const files = ['index.html', 'style.css', 'main.js', 'citation.bib', 'static/og.png',
   'static/figures/graphical-abstract-animated.svg', 'static/figures/regret-validation.png',
   'static/vendor/katex/katex.min.js'];
