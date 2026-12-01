@@ -13,6 +13,7 @@ Audit date: 1 December 2026.
 | Exact title, three authors, and two JHU departments | Paper p. 1, title and author block, and affiliation footnotes | Ravajiri and Hobbs: Environmental Health and Engineering; Drgoňa: Civil and Systems Engineering |
 | Accepted to CDC 2026 | arXiv comments and the official PaperPlaza Thursday program, ThAT5.7 | No unverified proceedings DOI, page numbers, or published status |
 | Hero and method summary | Introduction; Section III; Algorithms 1–2 | Offline training and online one-step control are separated |
+| Hero punchline: "Learning fast battery dispatch with safety guarantees." | Section IV-B, Assumption 1, Theorems 1-2; empirical speed comparison in Table I | Safety means nominal recursive SOC feasibility under the assumptions retained in the Safety section; no disturbance-robust or universal guarantee is asserted |
 | Net-metered residential battery; 24-hour horizon; hourly steps | Section II-A; Equations (1)–(3); Algorithm 2 | One battery in simulation, not a fleet or physical deployment |
 | Electricity and rainflow cost objective | Equation (1); Section II-B, Equations (4)–(5) | Nonlinear, path-dependent cycle degradation; the comparator uses a PWL approximation |
 | Inputs: forecast channels, SOC, and sine/cosine time features | Section III-A, Equation (6) | Buy-sell price spread is used in the policy input; normalized stored energy |
