@@ -1,0 +1,14 @@
+{
+  "name": "safe-mi-dpc-battery-website",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "generate:abstract": "node scripts/build-animated-abstract.mjs",
+    "generate:social": "node scripts/generate-social.mjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}
+
